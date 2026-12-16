@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LonelyRunner.hasLR_of_two_mul_add_three_prime",
+    "LonelyRunner.hasLR_punctured_triple_box_base",
+    "LonelyRunner.hasLR_punctured_triple_box_prime_succ",
+    "LonelyRunner.hasLR_of_prime_offset"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
