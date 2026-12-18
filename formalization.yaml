@@ -33,6 +33,16 @@ sources:
     author_endorsement: "participated"
     note: "Panoramic survey and 15-package Lean 4 suite (https://github.com/silverdavi/lonely-runner)."
 
+related_formalizations:
+  - id: "https://github.com/silverdavi/lonely-runner"
+    relationship: "adapts"
+    note: >
+      Standalone Comparator packaging of the author's own BoundedBeyond2K.lean and supporting
+      LonelyRunner modules from silverdavi/lonely-runner (archived at
+      https://doi.org/10.5281/zenodo.24822931 and https://doi.org/10.5281/zenodo.25305946),
+      ported by the same author to Lean 4.36.0 module headers with an explicit
+      Challenge/Solution specification surface.
+
 classification:
   arxiv:
     - "math.NT"
