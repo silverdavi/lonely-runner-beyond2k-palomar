@@ -42,6 +42,14 @@ related_formalizations:
       https://doi.org/10.5281/zenodo.24822931 and https://doi.org/10.5281/zenodo.25305946),
       ported by the same author to Lean 4.36.0 module headers with an explicit
       Challenge/Solution specification surface.
+  - id: "https://github.com/ElVec1o/lonely-runner-covering"
+    relationship: "independent"
+    note: >
+      Vico Bonfioli's earlier Lean 4 formalization on [1, 2m]: v1.0.0 (17 Oct 2026,
+      https://doi.org/10.5281/zenodo.23435305) formalized Theorem D (dense_floor_of_prime,
+      matching hasLR_of_two_mul_add_one_prime in supporting module LonelyRunner/BoundedLRC.lean),
+      and v1.1.0 (9 Nov 2026, https://doi.org/10.5281/zenodo.24088074) provides a Lean table
+      proving [1, 2m] for every 2 <= m <= 126. Zero code is shared.
 
 classification:
   arxiv:
